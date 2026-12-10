@@ -4,6 +4,7 @@ Built 2026-12-10 for Abdul.
 
 - Markets: GOLD, BTCUSD, US30
 - News: FOMC, NFP, CPI
+- Automatic economic news: on
 - Free rules bot
 - Paper trading only — no real-money auto trading
 - Abdul makes every real decision
